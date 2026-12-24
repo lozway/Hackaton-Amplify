@@ -1,0 +1,16 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Principal": { "Service": "amplifygen3.amazonaws.com" },
+      "Action": "sts:AssumeRole",
+      "Condition": {
+        "StringEquals": {
+          "aws:SourceAccount": "399717051470",
+          "aws:SourceArn": "arn:aws:amplifygen3:us-east-1:399717051470:app/skillbank/environment/preview"
+        }
+      }
+    }
+  ]
+}
